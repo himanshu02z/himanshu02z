@@ -89,11 +89,6 @@ An AI-powered Telegram assistant built using **n8n**.
 
 ---
 
-## 🏏 Cricket Shot Pose Detection
-
-Computer Vision project using **MediaPipe** for pose estimation and cricket shot analysis.
-
----
 
 ## ☁️ Cloud & Automation
 
